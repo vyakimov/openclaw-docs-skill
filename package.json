@@ -1,0 +1,12 @@
+{
+  "name": "clawdocs",
+  "version": "1.2.2",
+  "description": "Openclaw documentation expert with decision tree navigation, search scripts, doc fetching, version tracking, and config snippets",
+  "main": "SKILL.md",
+  "keywords": [
+    "openclaw",
+    "documentation",
+    "help",
+    "docs"
+  ]
+}
